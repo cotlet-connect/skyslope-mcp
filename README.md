@@ -143,7 +143,7 @@ As an API endpoint: Yes. Save the date list as an endpoint in Cotlet and call it
 
 #### Can AI find DigiSign envelopes in SkySlope that nobody signed after 48 hours and resend the reminder?
 
-Partly. DigiSign has a Send Reminder button on each envelope, and you press it one by one. With Cotlet, your agent lists envelopes unsigned after 48 hours with the signer and resends the reminders. Nothing is sent until you say yes.
+Yes. DigiSign has a Send Reminder button on each envelope. With Cotlet, an automation checks every hour in the cloud for envelopes unsigned after 48 hours and resends the reminder to the signer. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Find SkySlope DigiSign envelopes not signed after 48 hours, list the signer for each and resend a reminder after my OK."
 
@@ -187,7 +187,7 @@ As an API endpoint: Yes. Save the contact read as an endpoint in Cotlet that ret
 
 #### Does SkySlope integrate with Follow Up Boss, and how do I keep deal status in sync?
 
-Partly. SkySlope's integrations page lists its CRM partners, so check it for Follow Up Boss first. With Cotlet, your agent reads file status in SkySlope and updates the person in Follow Up Boss, both signed in in your Cloud Browser. Nothing changes until you say yes.
+Yes. SkySlope's integrations page lists its CRM partners, so check it first. With Cotlet, an automation reads file status every hour in the cloud and updates the person in Follow Up Boss, both signed in in your Cloud Browser. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read the status of my open SkySlope files and note it on each client in Follow Up Boss. Show me the list before you change anything."
 
